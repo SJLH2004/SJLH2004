@@ -25,6 +25,7 @@ obsession: **silent failures**, where every API call reports success and the out
 | Repo | What it does |
 |---|---|
 | [**illustrator-vector-kit**](https://github.com/SJLH2004/illustrator-vector-kit) | Turn a bitmap or a natural-language description into a natively editable Illustrator `.ai` file — real layers, paths, text frames. `Python · Illustrator` |
+| [**psd-native-text-kit**](https://github.com/SJLH2004/psd-native-text-kit) | Turn bitmap text baked into a layered PSD into real, editable Photoshop text layers — created inside Photoshop itself, positions calibrated against the actual render. `Python · Photoshop` |
 
 ### 🔍 Local-first tooling
 
