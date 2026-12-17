@@ -26,6 +26,8 @@ obsession: **silent failures**, where every API call reports success and the out
 |---|---|
 | [**illustrator-vector-kit**](https://github.com/SJLH2004/illustrator-vector-kit) | Turn a bitmap or a natural-language description into a natively editable Illustrator `.ai` file — real layers, paths, text frames. `Python · Illustrator` |
 | [**psd-native-text-kit**](https://github.com/SJLH2004/psd-native-text-kit) | Turn bitmap text baked into a layered PSD into real, editable Photoshop text layers — created inside Photoshop itself, positions calibrated against the actual render. `Python · Photoshop` |
+| [**psd-layer-split-rebuild**](https://github.com/SJLH2004/psd-layer-split-rebuild) | Turn a flat illustration or poster into a layered PSD — one element per layer, native editable text — with the Live2D PSD methodology and Photoshop automation pitfalls. `Methodology · Photoshop` |
+| [**poster-hybrid-kit**](https://github.com/SJLH2004/poster-hybrid-kit) | Hybrid infographic poster pipeline: HTML/CSS layout + vector graphics + native editable Photoshop text — one command produces a data-accurate A3 PSD. `Python · PS + Browser` |
 
 ### 🔍 Local-first tooling
 
