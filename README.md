@@ -15,7 +15,9 @@ obsession: **silent failures**, where every API call reports success and the out
 
 | Repo | What it does |
 |---|---|
-| [**ae-mg-animation-kit**](https://github.com/SJLH2004/ae-mg-animation-kit) | Script-drive After Effects to build a whole flat-graphics MG explainer: storyboard → per-shot comps → headless render → spec-compliant H.264. Ships **30 silent-failure pitfalls** and 6 runnable scripts. `Python · After Effects` |
+| [**ae-mg-animation-kit**](https://github.com/SJLH2004/ae-mg-animation-kit) | Script-drive After Effects to build a whole flat-graphics MG explainer: storyboard → per-shot comps → headless render → spec-compliant H.264. Ships **37 silent-failure pitfalls** and 6 runnable scripts. `Python · After Effects` |
+| [**aftereffects-automation**](https://github.com/SJLH2004/aftereffects-automation) | Python ↔ After Effects 2023 bridge: inject JSX, return results as JSON, render headless with aerender, encode with ffmpeg — plus 15 pitfalls that explain every silent failure. `Python · After Effects` |
+| [**heritage-infovis-mg-kit**](https://github.com/SJLH2004/heritage-infovis-mg-kit) | Heritage infographic poster → vector assets → scripted AE motion piece: PSD layer extraction, Illustrator trace, camera-driven exhibition-board animation (60–90 s), original score/foley mixing, delivery checks. `Python · AE + Illustrator` |
 | [**ae-template-retrofit-kit**](https://github.com/SJLH2004/ae-template-retrofit-kit) | Retrofit an existing AE template (copy/images/timeline/grade) by config, then verify the render against spec. `Python · After Effects` |
 | [**premiere-autocut**](https://github.com/SJLH2004/premiere-autocut) | Drive Premiere Pro from Python to build timelines from a shot list — with a self-built CEP bridge, proxy workflow, and Motion inspect/reset tools. `Python · Premiere` |
 | [**video-score-composer**](https://github.com/SJLH2004/video-score-composer) | Compose an original score locked to the picture's motion. Synthesised from oscillators — no samples, no licensing risk. `Python · numpy` |
