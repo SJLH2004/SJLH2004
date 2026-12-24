@@ -27,9 +27,10 @@ obsession: **silent failures**, where every API call reports success and the out
 | Repo | What it does |
 |---|---|
 | [**illustrator-vector-kit**](https://github.com/SJLH2004/illustrator-vector-kit) | Turn a bitmap or a natural-language description into a natively editable Illustrator `.ai` file — real layers, paths, text frames. `Python · Illustrator` |
-| [**psd-native-text-kit**](https://github.com/SJLH2004/psd-native-text-kit) | Turn bitmap text baked into a layered PSD into real, editable Photoshop text layers — created inside Photoshop itself, positions calibrated against the actual render. `Python · Photoshop` |
+| [**psd-native-text-kit**](https://github.com/SJLH2004/psd-native-text-kit) | Turn bitmap text baked into a layered PSD into real, editable Photoshop text layers — created inside Photoshop itself, positions calibrated against the actual render. Optional whole-poster base mode, mixed-layer text erase (`keep_pixel`) and locked font sizes (`size_override`). `Python · Photoshop` |
 | [**psd-layer-split-rebuild**](https://github.com/SJLH2004/psd-layer-split-rebuild) | Turn a flat illustration or poster into a layered PSD — one element per layer, native editable text — with the Live2D PSD methodology and Photoshop automation pitfalls. `Methodology · Photoshop` |
 | [**poster-hybrid-kit**](https://github.com/SJLH2004/poster-hybrid-kit) | Hybrid infographic poster pipeline: HTML/CSS layout + vector graphics + native editable Photoshop text — one command produces a data-accurate A3 PSD. `Python · PS + Browser` |
+| [**poster-vector-trace-kit**](https://github.com/SJLH2004/poster-vector-trace-kit) | Rebuild the geometric layout of a bitmap poster as clean editable vector line art at 1:1 (AI + SVG) via Illustrator's technical-drawing trace — OCR-guided text erase first, headless preview check after. `Python · Illustrator` |
 
 ### 🔍 Local-first tooling
 
@@ -45,6 +46,7 @@ obsession: **silent failures**, where every API call reports success and the out
 |---|---|
 | [**cn-doc-delivery-spec**](https://github.com/SJLH2004/cn-doc-delivery-spec) | Delivery spec for Chinese formal documents: faithful to the source, format-preserving, third-person, editable artifacts. `Spec` |
 | [**visual-style-spec**](https://github.com/SJLH2004/visual-style-spec) | An executable visual style guide: three picture styles, colour-grading instincts, palette rules, ticket/stamp poster conventions. `Spec` |
+| [**red-ai-video-audit**](https://github.com/SJLH2004/red-ai-video-audit) | Compliance audit kit for AI short videos on Party-history / revolutionary themes: clause-by-clause verdict matrix, content red lines, P0/P1/P2 remediation list, and a stdlib AI-frame-ratio calculator. `Spec · Python` |
 
 ---
 
