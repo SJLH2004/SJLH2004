@@ -46,7 +46,6 @@ obsession: **silent failures**, where every API call reports success and the out
 |---|---|
 | [**cn-doc-delivery-spec**](https://github.com/SJLH2004/cn-doc-delivery-spec) | Delivery spec for Chinese formal documents: faithful to the source, format-preserving, third-person, editable artifacts. `Spec` |
 | [**visual-style-spec**](https://github.com/SJLH2004/visual-style-spec) | An executable visual style guide: three picture styles, colour-grading instincts, palette rules, ticket/stamp poster conventions. `Spec` |
-| [**red-ai-video-audit**](https://github.com/SJLH2004/red-ai-video-audit) | Compliance audit kit for AI short videos on Party-history / revolutionary themes: clause-by-clause verdict matrix, content red lines, P0/P1/P2 remediation list, and a stdlib AI-frame-ratio calculator. `Spec · Python` |
 
 ---
 
